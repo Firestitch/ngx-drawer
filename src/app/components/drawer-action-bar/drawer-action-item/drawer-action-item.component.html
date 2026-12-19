@@ -5,6 +5,9 @@
       <button
         mat-icon-button
         type="button"
+        [attr.data-fs-part]="action.close ? 'close' : 'action'"
+        [attr.data-fs-key]="action.name || null"
+        [attr.aria-label]="action.tooltip || null"
         [matTooltip]="action.tooltip"
         [matTooltipShowDelay]="tooltipShowDelay"
         [disabled]="action.disabled"
@@ -19,6 +22,9 @@
       <button
         mat-icon-button
         type="button"
+        [attr.data-fs-part]="action.close ? 'close' : 'action'"
+        [attr.data-fs-key]="action.name || null"
+        [attr.aria-label]="action.tooltip || null"
         class="sub-action"
         [fsMenuTriggerFor]="menu"
         [matTooltip]="action.tooltip"
@@ -66,6 +72,9 @@
       <button
         mat-icon-button
         type="button"
+        [attr.data-fs-part]="action.close ? 'close' : 'action'"
+        [attr.data-fs-key]="action.name || null"
+        [attr.aria-label]="action.tooltip || null"
         [matTooltip]="action.tooltip"
         [matTooltipShowDelay]="tooltipShowDelay"
         [disabled]="action.disabled"

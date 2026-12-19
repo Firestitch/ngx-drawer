@@ -18,7 +18,8 @@ import { DrawerMenuRef } from '../../classes/drawer-menu-ref';
     templateUrl: 'drawer-menu.component.html',
     styleUrls: ['drawer-menu.component.scss'],
     host: {
-        'class': 'mat-elevation-z2'
+        'class': 'mat-elevation-z2',
+        'data-fs': 'drawer-menu',
     },
     changeDetection: ChangeDetectionStrategy.OnPush,
     standalone: true,

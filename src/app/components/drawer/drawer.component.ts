@@ -32,6 +32,9 @@ import { FsDrawerActionBarComponent } from '../drawer-action-bar/drawer-action-b
   ],
   host: {
     class: 'fs-drawer-container',
+    // @firestitch/test's hooks (guide/fs-hooks.md): loading until it has slid open, ready once open
+    'data-fs': 'drawer',
+    '[attr.data-fs-state]': "isOpen ? 'ready' : 'loading'",
   },
   encapsulation: ViewEncapsulation.None,
   changeDetection: ChangeDetectionStrategy.OnPush,
@@ -134,10 +137,12 @@ export class FsDrawerComponent extends BasePortalOutlet implements OnInit, OnDes
 
   public open() {
     this.isOpen = true;
+    this._cdRef.markForCheck();
   }
 
   public close() {
     this.isOpen = false;
+    this._cdRef.markForCheck();
   }
 
   public openSide() {

@@ -3,6 +3,7 @@
     class="mat-elevation-z2 drawer-container"
     [ngClass]="config.position">
   <fs-drawer-action-bar
+    data-fs-part="action-bar"
     class="drawer-action-bar"
     type="main"
     [fsDrawerResizer]="drawerContainer"
@@ -15,6 +16,7 @@
   @if (sideTemplate) {
     <div
         class="drawer-side"
+        data-fs-part="side"
         #drawerSide>
       <ng-container [ngTemplateOutlet]="sideTemplate"></ng-container>
     </div>
@@ -29,6 +31,7 @@
   }
   <div
       class="drawer-content"
+      data-fs-part="content"
       #drawerContent>
     <ng-template cdkPortalOutlet></ng-template>
   </div>
